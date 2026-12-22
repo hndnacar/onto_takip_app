@@ -9,11 +9,20 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-3.8+-0175C2?logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore-FFCA28?logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Gemini%20AI-2.5%20Flash-8E75B2?logo=google&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/Google%20Maps-Places%20API-4285F4?logo=googlemaps&logoColor=white" alt="Google Maps" />
+  <img src="https://img.shields.io/badge/Flutter-3.x-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-3.8+-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Gemini%20AI-2.5%20Flash-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini AI" />
+  <img src="https://img.shields.io/badge/Google%20Maps-Places%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
+  <img src="https://img.shields.io/badge/T%C3%9CB%C4%B0TAK-Destekli%20Proje-059669?style=flat-square" alt="TÜBİTAK Destekli Proje" />
+</p>
+
+<p align="center">
+  <a href="https://hndnacar.github.io/onkotakip.html">Proje Vitrini</a> •
+  <a href="#temel-özellikler-ve-modüller">10 Modül</a> •
+  <a href="#ekran-görüntüleri">13 Ekran Görüntüsü</a> •
+  <a href="#kullanılan-teknolojiler">Teknolojiler</a> •
+  <a href="#kurulum-ve-çalıştırma">Kurulum</a>
 </p>
 
 ---
